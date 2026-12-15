@@ -1,4 +1,4 @@
-# Graph Report - SmartWard-Linux  (2026-12-07)
+# Graph Report - SmartWard-Linux  (2026-12-15)
 
 ## Corpus Check
 - Large corpus: 372 files · ~830,856 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder.
